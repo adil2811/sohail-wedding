@@ -195,9 +195,10 @@ export default function Invitation() {
                 Mr. &amp; Mrs. Shakeel Ahmed &amp; Farida Shaikh solicit your esteemed presence with family &amp; friends on the auspicious occasion of the wedding ceremony of their beloved son.
               </p>
               <section className="invitee-section reveal" aria-label="Personal invitation">
+                <p className="eyebrow">Your personal invitation</p>
                 <p className="invitee-line">
                   <span>Invitation for</span>
-                  {inviteName}
+                  <strong className="invitee-name">{inviteName}</strong>
                   {partyLabel ? (
                     <>
                       {" "}· <strong>{partyLabel}</strong>

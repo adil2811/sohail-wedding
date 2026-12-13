@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -117,6 +117,7 @@ a:focus-visible {
 }
 
 .cover-title em {
+  font-family: "Great Vibes", "Cormorant Garamond", cursive;
   font-size: 0.62em;
   font-style: italic;
 }
@@ -308,6 +309,7 @@ a:focus-visible {
 
 .hero-copy h2 {
   margin: 4px 0 8px;
+  font-family: "Great Vibes", "Cormorant Garamond", cursive;
   font-size: clamp(54px, 8vw, 112px);
   font-weight: 400;
   line-height: 1;
@@ -514,14 +516,58 @@ a:focus-visible {
 .invitee-section {
   width: min(100%, 560px);
   margin: 28px auto 8px;
-  padding: 18px 16px;
-  border-top: 1px solid #b9955760;
-  border-bottom: 1px solid #b9955760;
+  padding: 22px 22px 20px;
+  border: 1px solid #c9a765;
+  border-radius: 3px;
+  background:
+    linear-gradient(135deg, #fffaf2e8, #f4e7cde6),
+    radial-gradient(circle at top, #fff 0, transparent 62%);
+  box-shadow: 0 14px 35px #9b7b431c;
+  position: relative;
+}
+
+.invitee-section::before,
+.invitee-section::after {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: #b99557;
+  content: "";
+}
+
+.invitee-section::before {
+  top: 8px;
+  left: 8px;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+
+.invitee-section::after {
+  right: 8px;
+  bottom: 8px;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
 }
 
 .invitee-section .invitee-line {
   margin: 0 !important;
   line-height: 1.7;
+}
+
+.invitee-section .eyebrow {
+  margin: 0 0 7px;
+  color: #9c7d4a;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.invitee-name {
+  color: #102c30;
+  font-family: "Great Vibes", "Cormorant Garamond", cursive;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0;
 }
 
 .invitee-line strong {
@@ -938,6 +984,7 @@ a:focus-visible {
 
 .footer h2 {
   margin: 12px 0;
+  font-family: "Great Vibes", "Cormorant Garamond", cursive;
   font-size: clamp(48px, 7vw, 72px);
   font-weight: 400;
 }
@@ -1083,6 +1130,17 @@ a:focus-visible {
 
   .families span:not(.family-amp) {
     font-size: 16px;
+  }
+
+  .invitee-section {
+    margin-top: 24px;
+    padding: 18px 14px;
+  }
+
+  .invitee-name {
+    display: block;
+    margin: 4px 0 2px;
+    font-size: 34px;
   }
 
   .family-amp {

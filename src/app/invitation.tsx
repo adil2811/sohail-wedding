@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
 
 const events = [
   {
@@ -49,6 +50,37 @@ function useCountdown() {
 export default function Invitation() {
   const [isOpen, setIsOpen] = useState(false);
   const countdown = useCountdown();
+  const searchParams = useSearchParams();
+
+  const inviteName =
+    searchParams
+      .get("name")
+      ?.trim()
+      .slice(0, 80) ||
+    searchParams
+      .get("to")
+      ?.trim()
+      .slice(0, 80) ||
+    searchParams
+      .get("guest")
+      ?.trim()
+      .slice(0, 80) ||
+    "Dear Guest";
+
+  const inviteNumber =
+    searchParams.get("number") ||
+    searchParams.get("count") ||
+    searchParams.get("guests") ||
+    searchParams.get("persons") ||
+    searchParams.get("invites") ||
+    "";
+  const normalizedInviteNumber = inviteNumber.trim();
+  const partyLabel =
+    normalizedInviteNumber === "5"
+      ? "Family"
+      : normalizedInviteNumber
+        ? `${normalizedInviteNumber} ${normalizedInviteNumber === "1" ? "Guest" : "Guests"}`
+        : "";
 
   useEffect(() => {
     const nodes = document.querySelectorAll<HTMLElement>(".reveal");
@@ -162,6 +194,17 @@ export default function Invitation() {
               <p className="blessing">
                 Mr. &amp; Mrs. Shakeel Ahmed &amp; Farida Shaikh solicit your esteemed presence with family &amp; friends on the auspicious occasion of the wedding ceremony of their beloved son.
               </p>
+              <section className="invitee-section reveal" aria-label="Personal invitation">
+                <p className="invitee-line">
+                  <span>Invitation for</span>
+                  {inviteName}
+                  {partyLabel ? (
+                    <>
+                      {" "}· <strong>{partyLabel}</strong>
+                    </>
+                  ) : null}
+                </p>
+              </section>
               <div className="families">
                 <div>
                   <strong>Sohail</strong>

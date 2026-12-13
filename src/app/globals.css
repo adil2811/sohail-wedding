@@ -511,6 +511,24 @@ a:focus-visible {
   font-style: italic;
 }
 
+.invitee-section {
+  width: min(100%, 560px);
+  margin: 28px auto 8px;
+  padding: 18px 16px;
+  border-top: 1px solid #b9955760;
+  border-bottom: 1px solid #b9955760;
+}
+
+.invitee-section .invitee-line {
+  margin: 0 !important;
+  line-height: 1.7;
+}
+
+.invitee-line strong {
+  color: #8d7042;
+  font-weight: 600;
+}
+
 .family-amp,
 .ornament,
 .moon-ornament {

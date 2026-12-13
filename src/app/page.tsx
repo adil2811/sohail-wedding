@@ -1,5 +1,10 @@
 import Invitation from "./invitation";
+import { Suspense } from "react";
 
 export default function Home() {
-  return <Invitation />;
+  return (
+    <Suspense fallback={null}>
+      <Invitation />
+    </Suspense>
+  );
 }

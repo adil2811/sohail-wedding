@@ -91,7 +91,8 @@ export default function Invitation() {
         id="invitation-cover"
         aria-label="Open wedding invitation"
       >
-        <p className="cover-kicker">With the blessings of Allah · A wedding invitation</p>
+        <p className="cover-kicker" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p className="cover-kicker-en">With the blessings of Allah</p>
         <h1 className="cover-title">
           <span>S &amp; A</span>
           <em>SOHAIL · ALISHA</em>
@@ -128,8 +129,9 @@ export default function Invitation() {
             ))}
           </div>
           <div className="hero-copy">
+            <p className="arabic-blessing" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
             <p className="eyebrow hero-invite">In the Name of Allah, The Most Beneficent &amp; Merciful</p>
-            <p className="hero-pairs">With family &amp; friends, you are warmly invited</p>
+            <p className="hero-pairs">Two souls, one heart, a lifetime of love</p>
             <h2 id="couple-names" tabIndex={-1}>Sohail <em>with</em> Alisha</h2>
             <p className="hero-date">Saturday, 2 January 2027 <span>·</span> 8:00 PM onwards</p>
             <p className="hero-hijri">23rd Rajjab 1448 Hijri</p>
@@ -172,7 +174,12 @@ export default function Invitation() {
                 </div>
               </div>
               <div className="ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
-              <p className="invitee-line"><span>Invitees</span> ____________________</p>
+              <p className="arabic-verse" lang="ar" dir="rtl">
+                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+              </p>
+              <p className="verse-translation">
+                And of His signs is that He created for you from yourselves mates that you may find rest in them, and He placed between you affection and mercy.
+              </p>
             </div>
           </section>
 
@@ -238,7 +245,10 @@ export default function Invitation() {
           <section className="section quote-section">
             <div className="quote-copy reveal">
               <div className="moon-ornament" aria-hidden="true">☾</div>
-              <blockquote>“In the Name of Allah, The Most Beneficent &amp; Merciful”</blockquote>
+              <p className="arabic-verse quote-arabic" lang="ar" dir="rtl">
+                بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+              </p>
+              <blockquote>May Allah bless you both, shower His grace upon you, and unite you in goodness.</blockquote>
               <p className="quote-source">With best compliments from</p>
               <div className="ornament" aria-hidden="true">✧</div>
               <p className="compliments">Pawaskar &amp; Shaikh Family</p>

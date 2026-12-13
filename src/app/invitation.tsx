@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 
 const events = [
   {
-    title: "Dawat e Walima",
-    date: "Saturday, 15 June 2027 · 10 Dhul Hijjah 1448 Hijri",
-    time: "7:00 PM onwards",
-    venue: "Grand Palace Banquet, Sample City",
+    title: "Dawat-e-Walima",
+    date: "Saturday, 2 January 2027 · 23rd Rajjab 1448 Hijri",
+    time: "8:00 PM onwards",
+    venue: "EEE Sasson High School, Near Nagpada, Mumbai",
     image: "/images/icon-walima.png",
     iconAlt: "Golden Walima celebration emblem",
   },
@@ -27,7 +27,7 @@ function useCountdown() {
   const [remaining, setRemaining] = useState([0, 0, 0, 0]);
 
   useEffect(() => {
-    const target = new Date("2027-06-15T19:00:00+05:30").getTime();
+    const target = new Date("2027-01-02T20:00:00+05:30").getTime();
     const update = () => {
       const seconds = Math.max(0, Math.floor((target - Date.now()) / 1000));
       setRemaining([
@@ -93,22 +93,22 @@ export default function Invitation() {
       >
         <p className="cover-kicker">With the blessings of Allah · A wedding invitation</p>
         <h1 className="cover-title">
-          <span>A &amp; Z</span>
-          <em>ALI · ZARA</em>
+          <span>S &amp; A</span>
+          <em>SOHAIL · ALISHA</em>
         </h1>
-        <p className="cover-names">15 <span>·</span> 06 <span>·</span> 27</p>
+        <p className="cover-names">02 <span>·</span> 01 <span>·</span> 27</p>
         <button
           className="envelope-button"
           type="button"
           onClick={openInvitation}
-          aria-label="Open Ali and Zara's wedding invitation"
+          aria-label="Open Sohail and Alisha's wedding invitation"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/envelope.png"
             alt="Royal sapphire blue envelope with golden Mughal embroidery"
           />
-          <span className="envelope-seal" aria-hidden="true">A · Z</span>
+          <span className="envelope-seal" aria-hidden="true">S · A</span>
         </button>
         <p className="open-hint">Tap the envelope to open</p>
         <span className="cover-corner cover-corner-top" aria-hidden="true">✧</span>
@@ -130,9 +130,9 @@ export default function Invitation() {
           <div className="hero-copy">
             <p className="eyebrow hero-invite">In the Name of Allah, The Most Beneficent &amp; Merciful</p>
             <p className="hero-pairs">With family &amp; friends, you are warmly invited</p>
-            <h2 id="couple-names" tabIndex={-1}>Ali <em>with</em> Zara</h2>
-            <p className="hero-date">Saturday, 15 June 2027 <span>·</span> 7:00 PM onwards</p>
-            <p className="hero-hijri">10 Dhul Hijjah 1448 Hijri</p>
+            <h2 id="couple-names" tabIndex={-1}>Sohail <em>with</em> Alisha</h2>
+            <p className="hero-date">Saturday, 2 January 2027 <span>·</span> 8:00 PM onwards</p>
+            <p className="hero-hijri">23rd Rajjab 1448 Hijri</p>
           </div>
           <div className="hero-art">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -148,26 +148,31 @@ export default function Invitation() {
         <main>
           <section className="section introduction" id="invitation">
             <div className="intro-copy reveal">
-              <div className="monogram-seal" aria-hidden="true">A·Z</div>
-              <p className="eyebrow">A family invitation</p>
+              <div className="monogram-seal" aria-hidden="true">S·A</div>
+              <p className="eyebrow">Bismillah</p>
               <h2>With the blessings of Allah</h2>
               <p className="blessing">
-                “In the Name of Allah, The Most Beneficent &amp; Merciful”<br />
-                Mr. &amp; Mrs. Ahmed Khan &amp; Fatima Khan solicit your esteemed presence with family &amp; friends on the auspicious occasion of the wedding ceremony of their beloved son.
+                “In the Name of Allah, The Most Beneficent &amp; Merciful”
+              </p>
+              <p className="blessing">
+                In loving memory of Late Abdul Kader Shaikh &amp; Late Halima Shaikh
+              </p>
+              <p className="blessing">
+                Mr. &amp; Mrs. Shakeel Ahmed &amp; Farida Shaikh solicit your esteemed presence with family &amp; friends on the auspicious occasion of the wedding ceremony of their beloved son.
               </p>
               <div className="families">
                 <div>
-                  <strong>Ali</strong>
-                  <span>Son of<br />Mr. Ahmed Khan<br />Mrs. Fatima Khan</span>
+                  <strong>Sohail</strong>
+                  <span>Son of<br />Mr. Shakeel Ahmed<br />Mrs. Farida Shaikh</span>
                 </div>
                 <span className="family-amp" aria-hidden="true">&amp;</span>
                 <div>
-                  <strong>Zara</strong>
-                  <span>Daughter of<br />Mr. Imran Malik<br />Mrs. Amina Malik</span>
+                  <strong>Alisha</strong>
+                  <span>D/o. Late Farooq Siraj Shaikh<br />Mrs. Yasmeen Shaikh</span>
                 </div>
               </div>
               <div className="ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
-              <p className="invitee-line"><span>Dear</span> ____________________</p>
+              <p className="invitee-line"><span>Invitees</span> ____________________</p>
             </div>
           </section>
 
@@ -175,7 +180,7 @@ export default function Invitation() {
             <div className="sparkles" aria-hidden="true">
               {Array.from({ length: 24 }, (_, index) => <span key={index} />)}
             </div>
-            <p className="eyebrow">Until the Dawat e Walima</p>
+            <p className="eyebrow">Until the Dawat-e-Walima</p>
             <div className="countdown" role="timer" aria-live="off">
               {countdown.map((value, index) => (
                 <div className="countdown-unit" key={index}>
@@ -188,8 +193,8 @@ export default function Invitation() {
 
           <section className="section celebrations" id="celebrations">
             <div className="section-heading reveal">
-              <p className="eyebrow">An invitation to celebrate</p>
-              <h2>Dawat e Walima</h2>
+              <p className="eyebrow">Insha Allah</p>
+              <h2>Dawat-e-Walima</h2>
               <div className="ornament" aria-hidden="true">✧</div>
             </div>
             <div className="event-grid">
@@ -215,11 +220,18 @@ export default function Invitation() {
               <img src="/images/venue.png" alt="An ornate royal celebration venue" loading="lazy" />
             </div>
             <div className="venue-copy reveal">
-              <p className="eyebrow">The Walima · 7:00 PM onwards</p>
+              <p className="eyebrow">The Walima · 8:00 PM onwards</p>
               <h2>Join us<br /><em>in celebration.</em></h2>
-              <p className="venue-city">Grand Palace Banquet</p>
-              <p>123 Celebration Avenue,<br />Sample City,<br />PIN 000000,<br />India.</p>
-              <a className="venue-button" href="https://maps.google.com/?q=Grand+Palace+Banquet" target="_blank" rel="noreferrer">Open venue map <span aria-hidden="true">↗</span></a>
+              <p className="venue-city">EEE Sasson High School</p>
+              <p>240, Sir J.J. Road,<br />Near Nagpada,<br />Mumbai – 400 008.</p>
+              <a
+                className="venue-button"
+                href="https://maps.google.com/?q=EEE+Sasson+High+School+240+Sir+J.J.+Road+Nagpada+Mumbai"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Open venue map <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </section>
 
@@ -229,7 +241,7 @@ export default function Invitation() {
               <blockquote>“In the Name of Allah, The Most Beneficent &amp; Merciful”</blockquote>
               <p className="quote-source">With best compliments from</p>
               <div className="ornament" aria-hidden="true">✧</div>
-              <p className="compliments">Khan &amp; Malik Family</p>
+              <p className="compliments">Pawaskar &amp; Shaikh Family</p>
             </div>
           </section>
 
@@ -241,10 +253,10 @@ export default function Invitation() {
 
         <footer className="footer">
           <p className="eyebrow">With best compliments from</p>
-          <h2>Khan <em>&amp;</em> Malik Family</h2>
-          <p className="footer-date">A &amp; Z · 15 · 06 · 2027</p>
+          <h2>Pawaskar <em>&amp;</em> Shaikh Family</h2>
+          <p className="footer-date">S &amp; A · 02 · 01 · 2027</p>
           <div className="ornament" aria-hidden="true">✧</div>
-          <p className="footer-note">Ali &amp; Zara<br />We look forward to celebrating with you.</p>
+          <p className="footer-note">Sohail &amp; Alisha<br />We look forward to celebrating with you.</p>
         </footer>
       </div>
     </>
